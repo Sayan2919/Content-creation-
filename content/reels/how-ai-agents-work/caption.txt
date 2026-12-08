@@ -1,0 +1,14 @@
+How does an AI agent actually work? 🤖 (explained calmly)
+
+🧠 LLM = the brain: thinks & decides
+🛠 Tools = the hands: search, calendar, code, email
+🔁 The loop = think → act → observe → repeat
+📒 Memory = the notebook: short-term & long-term
+✋ Human in the loop = good agents ask before they act
+
+💾 Save this so you can explain AI agents at work
+💬 Comment "RAG" and I'll explain it next
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#aiagents #generativeai #artificialintelligence #learnai #techexplained

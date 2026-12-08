@@ -1,0 +1,5 @@
+{
+  "provider": "kokoro",
+  "kokoro": { "voice": "af_heart", "speed": 0.95 },
+  "elevenlabs": { "voice": "PASTE_ELEVENLABS_VOICE_ID", "model": "eleven_multilingual_v2", "speed": 0.95, "stability": 0.6 }
+}

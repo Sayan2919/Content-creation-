@@ -1,0 +1,61 @@
+{
+  "default": "af_heart",
+  "voices": [
+    {
+      "provider": "kokoro",
+      "id": "af_heart",
+      "name": "Heart",
+      "description": "Female \u00b7 American \u00b7 warm, natural",
+      "sample": "content/voices/af_heart.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "af_nicole",
+      "name": "Nicole",
+      "description": "Female \u00b7 American \u00b7 soft, whispery",
+      "sample": "content/voices/af_nicole.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "af_bella",
+      "name": "Bella",
+      "description": "Female \u00b7 American \u00b7 friendly",
+      "sample": "content/voices/af_bella.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "af_sky",
+      "name": "Sky",
+      "description": "Female \u00b7 American \u00b7 gentle",
+      "sample": "content/voices/af_sky.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "bf_emma",
+      "name": "Emma",
+      "description": "Female \u00b7 British \u00b7 calm",
+      "sample": "content/voices/bf_emma.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "bf_isabella",
+      "name": "Isabella",
+      "description": "Female \u00b7 British \u00b7 clear",
+      "sample": "content/voices/bf_isabella.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "am_michael",
+      "name": "Michael",
+      "description": "Male \u00b7 American \u00b7 calm",
+      "sample": "content/voices/am_michael.mp3"
+    },
+    {
+      "provider": "kokoro",
+      "id": "bm_george",
+      "name": "George",
+      "description": "Male \u00b7 British \u00b7 deep",
+      "sample": "content/voices/bm_george.mp3"
+    }
+  ]
+}

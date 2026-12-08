@@ -1,0 +1,20 @@
+Why does AI make things up? 🤔 And say it so confidently? (explained calmly)
+
+🧠 AI doesn't look up facts. It predicts the next likely word.
+✅ Common facts → usually right
+⚠️ Rare facts → it picks something that *sounds* right
+
+Be extra careful with: rare topics, recent news, exact numbers & dates, quotes, links
+
+4 habits that help:
+1️⃣ Give it real sources (RAG)
+2️⃣ Ask where the info came from
+3️⃣ Let it say "I don't know"
+4️⃣ Double-check anything important
+
+Treat AI like a brilliant intern: fast, helpful, but check its work.
+
+💾 Save this · 💬 Comment "TOKEN" for tomorrow's explainer
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#aihallucination #generativeai #chatgpt #learnai #techexplained

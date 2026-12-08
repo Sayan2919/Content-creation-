@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Whisper Studio</title>
+<link rel="icon" href="content/branding/profile-pic-option-A-waveform.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand"><img src="content/branding/profile-pic-option-A-waveform.png" alt=""><div><b>AI Whisper Studio</b><span id="handle"></span></div></div>
+  <nav id="tabs">
+    <button data-tab="library" class="on">Library</button>
+    <button data-tab="request">New request</button>
+    <button data-tab="voices">Voices</button>
+    <button data-tab="branding">Profile kit</button>
+    <button data-tab="settings">Settings</button>
+  </nav>
+</header>
+
+<main>
+  <!-- LIBRARY -->
+  <section id="library" class="tab on">
+    <div class="head"><h1>Your content</h1><p>Watch, download and copy captions. Mark each item as posted to keep track.</p>
+      <div class="filters"><button data-f="all" class="chip on">All</button><button data-f="todo" class="chip">Not posted</button><button data-f="posted" class="chip">Posted</button></div></div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <!-- REQUEST -->
+  <section id="request" class="tab">
+    <div class="head"><h1>Request new content</h1><p>Describe what you want. Send it as a request on GitHub, or copy it and paste it to Claude in chat.</p></div>
+    <div class="two">
+      <form id="reqForm" class="panel">
+        <label>Topic<input name="topic" required placeholder="e.g. What is a token?"></label>
+        <div class="ideas" id="ideas"></div>
+        <label>What should it cover?<textarea name="details" rows="4" placeholder="Points, examples or an angle you want"></textarea></label>
+        <div class="row">
+          <label>Format<select name="format"><option>Reel</option><option>Carousel</option><option>Reel + carousel</option></select></label>
+          <label>Length<select name="length"><option>Short (30-45 s)</option><option selected>Medium (about 1 min)</option><option>Detailed (1.5-2 min)</option></select></label>
+        </div>
+        <label>Voice<select name="voice" id="reqVoice"></select></label>
+        <label>Anything else?<textarea name="notes" rows="2"></textarea></label>
+        <div class="actions">
+          <button type="submit" class="primary">Send request on GitHub</button>
+          <button type="button" id="copyReq">Copy for Claude chat</button>
+        </div>
+      </form>
+      <div class="panel">
+        <h3>Your requests</h3>
+        <p class="muted small">Open = waiting · Closed = made. Requests live as GitHub issues in your repo.</p>
+        <div id="reqList" class="reqlist"><p class="muted">Loading…</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VOICES -->
+  <section id="voices" class="tab">
+    <div class="head"><h1>Voices</h1><p>Play a sample and choose your default narrator. New requests use the voice you choose.</p></div>
+    <div id="voiceGrid" class="vgrid"></div>
+    <div class="panel" style="margin-top:24px">
+      <h3>ElevenLabs (premium voices)</h3>
+      <p class="muted">Most natural voices, about $5/month. Ready to switch on when you want it:</p>
+      <ol class="steps">
+        <li>Create an account at elevenlabs.io and pick a voice. Copy its <b>Voice ID</b>.</li>
+        <li>Paste the Voice ID in the <b>Settings</b> tab and choose ElevenLabs as the provider.</li>
+        <li>Give your <b>API key</b> to the video maker privately (a GitHub secret named <code>ELEVENLABS_API_KEY</code>, or in a Claude session). <b>Never paste the key into this website</b>, because it's public.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- BRANDING -->
+  <section id="branding" class="tab">
+    <div class="head"><h1>Profile kit</h1><p>Everything for your Instagram profile.</p></div>
+    <div class="two">
+      <div class="panel"><h3>Profile pictures</h3><div id="pics" class="pics"></div></div>
+      <div class="panel"><h3>Name &amp; category</h3><div id="names"></div><h3 style="margin-top:20px">Hashtags</h3><div id="tags"></div></div>
+    </div>
+    <div class="panel" style="margin-top:20px"><h3>Bio options</h3><div id="bios" class="bios"></div></div>
+  </section>
+
+  <!-- SETTINGS -->
+  <section id="settings" class="tab">
+    <div class="head"><h1>Settings</h1><p>Saved in this browser only.</p></div>
+    <form id="setForm" class="panel narrow">
+      <label>Voice provider<select name="provider"><option value="kokoro">Kokoro (free)</option><option value="elevenlabs">ElevenLabs (paid)</option></select></label>
+      <label>Default Kokoro voice<select name="kokoroVoice" id="setVoice"></select></label>
+      <label>ElevenLabs Voice ID<input name="elevenVoice" placeholder="e.g. 21m00Tcm4TlvDq8y6"></label>
+      <label>Speaking speed<select name="speed"><option value="0.9">Slower (0.9)</option><option value="0.95" selected>Calm (0.95)</option><option value="1.0">Normal (1.0)</option><option value="1.05">Faster (1.05)</option></select></label>
+      <div class="actions"><button class="primary">Save</button><span id="saved" class="muted"></span></div>
+    </form>
+  </section>
+</main>
+
+<dialog id="player"><button class="x" onclick="this.parentElement.close()">✕</button><div id="playerBody"></div></dialog>
+<div id="toast"></div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{width:1080px;height:1920px;background:#0B1020;font-family:Inter,sans-serif;color:#F2F4F8;overflow:hidden;position:relative}
+.glow{position:absolute;width:1200px;height:1200px;border-radius:50%;background:radial-gradient(circle,rgba(124,92,255,.25),transparent 65%);top:-400px;right:-500px}
+.sc{position:absolute;left:90px;right:120px;top:300px;bottom:460px;display:flex;flex-direction:column;justify-content:center}
+.e{opacity:0}
+.tag{font-family:'JetBrains Mono';font-size:34px;color:#8B93A7;letter-spacing:3px;text-transform:uppercase;margin-bottom:40px}
+.h{font-family:'Inter Display';font-weight:800;font-size:132px;line-height:1.02;letter-spacing:-3px}
+.h2{font-family:'Inter Display';font-weight:800;font-size:104px;line-height:1.05;letter-spacing:-2px;margin-bottom:56px}
+.p{font-size:54px;line-height:1.35;color:#C9CEDA}
+.a{color:#9B87FF}.g{color:#3DDC97}.o{color:#FFB547}
+.step{display:flex;align-items:center;gap:32px;margin-bottom:34px}
+.num{flex:none;width:92px;height:92px;border-radius:50%;background:#1FA971;color:#fff;font-weight:800;font-size:44px;display:flex;align-items:center;justify-content:center}
+.step span{font-size:58px;font-weight:600}
+.card{background:#151B30;border:3px solid #232B47;border-radius:32px;padding:44px 48px;margin-bottom:36px}
+.lbl{font-family:'JetBrains Mono';font-size:32px;letter-spacing:3px;margin-bottom:16px}
+.card .p{font-size:50px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.grid .card{margin:0}
+.grid h3{font-size:64px;font-weight:800}
+.bar{position:absolute;left:0;top:0;height:12px;background:#7C5CFF}
+.handle{position:absolute;left:90px;top:170px;font-family:'JetBrains Mono';font-size:34px;color:#8B93A7}
+</style></head><body>
+<div class="glow"></div><div class="bar" id="bar"></div><div class="handle">@agents.explained</div>
+
+<div class="sc" data-s="0" data-x="3.2">
+ <div class="e tag" data-t="0">AI concepts · explained simply</div>
+ <div class="e h" data-t="0.2">Chatbot</div>
+ <div class="e h a" data-t="0.6">vs</div>
+ <div class="e h" data-t="1.0">AI Agent</div>
+ <div class="e p" data-t="1.8" style="margin-top:56px">Most people mix these up.<br><b style="color:#fff">Here's the difference.</b></div>
+</div>
+
+<div class="sc" data-s="3.2" data-x="7.4">
+ <div class="e tag" data-t="3.2">01 · The chatbot</div>
+ <div class="e h2" data-t="3.4">A chatbot <span class="a">talks.</span></div>
+ <div class="e p" data-t="4.2">You ask a question.</div>
+ <div class="e p" data-t="4.9">It writes an answer.</div>
+ <div class="e card" data-t="5.7" style="margin-top:48px"><div class="lbl o">BUT</div><div class="p">It doesn't <b style="color:#fff">do</b> anything for you.</div></div>
+</div>
+
+<div class="sc" data-s="7.4" data-x="13.4">
+ <div class="e tag" data-t="7.4">02 · The AI agent</div>
+ <div class="e h2" data-t="7.6">An agent <span class="g">acts.</span></div>
+ <div class="e step" data-t="8.4"><div class="num">1</div><span>You give it a goal</span></div>
+ <div class="e step" data-t="9.3"><div class="num">2</div><span>It plans the steps</span></div>
+ <div class="e step" data-t="10.2"><div class="num">3</div><span>It uses tools</span></div>
+ <div class="e step" data-t="11.1"><div class="num">4</div><span>It checks the result</span></div>
+ <div class="e step" data-t="12.0"><div class="num">5</div><span>Repeats until done</span></div>
+</div>
+
+<div class="sc" data-s="13.4" data-x="20.0">
+ <div class="e tag" data-t="13.4">03 · Example</div>
+ <div class="e h2" data-t="13.6" style="font-size:84px">"Find me a flight to Berlin under €150"</div>
+ <div class="e card" data-t="14.8"><div class="lbl o">CHATBOT</div><div class="p">"Try booking on a Tuesday and compare sites…"</div></div>
+ <div class="e card" data-t="16.8" style="border-color:#1FA971"><div class="lbl g">AI AGENT</div><div class="p">Searches → compares → finds €129 → <b style="color:#fff">asks you</b> → books it.</div></div>
+</div>
+
+<div class="sc" data-s="20.0" data-x="25.0">
+ <div class="e tag" data-t="20.0">04 · The formula</div>
+ <div class="e h2" data-t="20.2">Agent =</div>
+ <div class="grid">
+  <div class="e card" data-t="20.8"><div class="lbl a">BRAIN</div><h3>LLM</h3></div>
+  <div class="e card" data-t="21.5"><div class="lbl g">HANDS</div><h3>Tools</h3></div>
+  <div class="e card" data-t="22.2"><div class="lbl o">ENGINE</div><h3>Loop</h3></div>
+  <div class="e card" data-t="22.9"><div class="lbl" style="color:#5CC8FF">NOTEBOOK</div><h3>Memory</h3></div>
+ </div>
+</div>
+
+<div class="sc" data-s="25.0" data-x="99">
+ <div class="e tag" data-t="25.0">Save this</div>
+ <div class="e h" data-t="25.2" style="font-size:116px">One AI concept a day.</div>
+ <div class="e h a" data-t="25.8" style="font-size:116px">No jargon.</div>
+ <div class="e p" data-t="26.6" style="margin-top:56px">Follow <b style="color:#fff">@agents.explained</b><br>Next: RAG in 30 seconds</div>
+</div>
+
+<script>
+const D=29;
+const ease=x=>1-Math.pow(1-Math.min(Math.max(x,0),1),3);
+window.render=t=>{
+ document.getElementById('bar').style.width=(t/D*100)+'%';
+ document.querySelectorAll('.sc').forEach(s=>{
+  const S=+s.dataset.s,X=+s.dataset.x;
+  const out=ease((t-X)/0.35);
+  s.style.opacity=t<S?0:1-out; s.style.transform=`translateY(${-60*out}px)`;
+  s.querySelectorAll('.e').forEach(e=>{const k=ease((t-(+e.dataset.t))/0.45);
+   e.style.opacity=k; e.style.transform=`translateY(${(1-k)*50}px)`;});
+ });
+};
+</script></body></html>

@@ -1,0 +1,58 @@
+{
+  "items": [
+    {
+      "slug": "how-ai-agents-work",
+      "title": "How AI agents work",
+      "day": 1,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 119,
+      "video": "content/reels/how-ai-agents-work/video.mp4",
+      "cover": "content/reels/how-ai-agents-work/cover.png",
+      "caption": "content/reels/how-ai-agents-work/caption.txt",
+      "created": "2026-12-08"
+    },
+    {
+      "slug": "rag-explained",
+      "title": "RAG explained",
+      "day": 2,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 105,
+      "video": "content/reels/rag-explained/video.mp4",
+      "cover": "content/reels/rag-explained/cover.png",
+      "caption": "content/reels/rag-explained/caption.txt",
+      "created": "2026-12-08"
+    },
+    {
+      "slug": "hallucinations",
+      "title": "Why AI makes things up",
+      "day": 3,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 89,
+      "video": "content/reels/hallucinations/video.mp4",
+      "cover": "content/reels/hallucinations/cover.png",
+      "caption": "content/reels/hallucinations/caption.txt",
+      "created": "2026-12-08"
+    },
+    {
+      "slug": "carousel-chatbot-vs-agent",
+      "title": "Chatbot vs AI agent (carousel)",
+      "day": 0,
+      "type": "carousel",
+      "slides": [
+        "content/carousel-chatbot-vs-agent/slide-1.png",
+        "content/carousel-chatbot-vs-agent/slide-2.png",
+        "content/carousel-chatbot-vs-agent/slide-3.png",
+        "content/carousel-chatbot-vs-agent/slide-4.png",
+        "content/carousel-chatbot-vs-agent/slide-5.png",
+        "content/carousel-chatbot-vs-agent/slide-6.png",
+        "content/carousel-chatbot-vs-agent/slide-7.png"
+      ],
+      "cover": "content/carousel-chatbot-vs-agent/slide-1.png",
+      "caption": "content/carousel-chatbot-vs-agent/caption.txt",
+      "created": "2026-12-08"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+USERNAME:      the.a.i.whisper
+DISPLAY NAME:  AI Agents & GenAI, Explained   (Instagram search reads this field)
+CATEGORY:      Education   (Edit profile > Category)
+
+BIO OPTION 1 (recommended)
+--------------------------
+🤖 AI agents & GenAI, explained calmly
+🧠 One concept a day, no jargon, no hype
+💾 Save it, learn it, use it at work
+#AIAgents #GenAI
+
+BIO OPTION 2
+------------
+Quiet explanations for a loud AI world 🤫
+🤖 AI agents · LLMs · RAG · GenAI
+📚 New concept daily, explained simply
+#LearnAI #GenAI
+
+BIO OPTION 3 (career angle)
+---------------------------
+🤖 GenAI & AI agents made simple
+🚀 The AI skills employers want in 2027
+🎧 Calm, clear, 1 concept a day
+#AIAgents #LearnAI
+
+Note: hashtags in a bio are clickable and can send visitors away from your page,
+so use 2 at most. Put the rest in each post's caption.
+
+REEL CAPTION HASHTAGS (pick 5 per post; Instagram's limit)
+----------------------------------------------------------
+Core:      #aiagents #generativeai #artificialintelligence #learnai #techexplained
+Swap-ins:  #genai #llm #machinelearning #chatgpt #aiexplained #futureofwork #aitools

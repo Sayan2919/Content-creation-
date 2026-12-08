@@ -1,0 +1,15 @@
+Chatbot or AI agent? Most people mix them up 🤖
+
+A chatbot TALKS. You ask, it answers.
+An agent ACTS. You give it a goal, and it plans, uses tools, checks its work and keeps going until the job is done.
+
+The simple formula:
+Agent = LLM (brain) + Tools (hands) + Loop (engine) + Memory (notebook)
+
+👉 Save this so you can explain it at work.
+💬 Comment "AGENT" if you want a post on how to build a simple one.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+Tomorrow: RAG explained in 30 seconds.
+
+#aiagents #generativeai #artificialintelligence #learnai #techexplained
