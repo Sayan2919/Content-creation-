@@ -1,3 +1,4 @@
-models/
+models
 work/
 __pycache__/
+*.log

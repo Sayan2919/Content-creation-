@@ -1,0 +1,17 @@
+AI doesn't read words. It reads tokens. 🧩 (explained calmly)
+
+🔹 A token = a small chunk of text (a word, part of a word, or punctuation)
+🔹 Rule of thumb: 100 tokens ≈ 75 English words
+🔹 A tokenizer splits your text, then turns each piece into an ID number
+
+💰 You pay per token:
+➡️ Input = your prompt, files and chat history
+⬅️ Output = the answer (usually costs more)
+Example: 2,000 in + 500 out ≈ 1.4 cents. Small, until it's 10,000 times a day.
+
+💡 Save money: shorter prompts, concise answers, don't resend long files
+
+💾 Save this · 💬 Comment "MCP" for the next explainer
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#tokens #generativeai #llm #learnai #techexplained
