@@ -37,6 +37,18 @@
       "created": "2026-12-08"
     },
     {
+      "slug": "what-is-a-token",
+      "title": "What is a token?",
+      "day": 4,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 92,
+      "video": "content/reels/what-is-a-token/video.mp4",
+      "cover": "content/reels/what-is-a-token/cover.png",
+      "caption": "content/reels/what-is-a-token/caption.txt",
+      "created": "2026-12-08"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
