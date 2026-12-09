@@ -6,11 +6,11 @@ def lines(pairs,col):
     s='<svg class="e" width="870" height="900">'
     for x1,y1,x2,y2 in pairs: s+=f'<line x1="{x1}" y1="{y1}" x2="{x2}" y2="{y2}" stroke="{col}" stroke-width="4" opacity=".85"/>'
     return s+'</svg>'
-def apps(): return [(bx(0,y,250,150,l,'#9B87FF',t,border='#7C5CFF'),None) for (l,t),y in zip(APPS,AY)]
+def apps(): return [(bx(0,y,310,150,l,'#9B87FF',t,border='#7C5CFF'),None) for (l,t),y in zip(APPS,AY)]
 def tools(): return [(bx(620,y,250,140,'TOOL','#3DDC97',t,border='#1FA971'),None) for t,y in zip(TOOLS,TY)]
-MESS=lines([(250,a+75,620,t+70) for a in AY for t in TY],'#E25C8A')
+MESS=lines([(310,a+75,620,t+70) for a in AY for t in TY],'#E25C8A')
 HUB='<div class="e" style="position:absolute;left:345px;top:360px;width:180px;height:180px;border-radius:50%;background:radial-gradient(circle,#7C5CFF,#4B33C9);display:flex;align-items:center;justify-content:center;font-family:Inter Display;font-weight:800;font-size:56px;color:#fff;box-shadow:0 0 80px rgba(124,92,255,.6)">MCP</div>'
-CLEAN=lines([(250,a+75,350,450) for a in AY]+[(520,450,620,t+70) for t in TY],'#9B87FF')
+CLEAN=lines([(310,a+75,350,450) for a in AY]+[(520,450,620,t+70) for t in TY],'#9B87FF')
 S=[
  ('',[('<div class="e tag">AI concepts · explained calmly</div>',None),
   ('<div class="e h" style="font-size:150px">What is <span class="a">MCP?</span></div>','What is M C P?'),
