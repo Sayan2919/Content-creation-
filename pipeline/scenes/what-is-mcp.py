@@ -1,5 +1,5 @@
 # Scenes for the "What is MCP?" Reel. Each element: (html, narration or None).
-APPS=[('AI APP','Chat app'),('AI APP','Code editor'),('AI APP','Your agent')]
+APPS=[('AI APP','Chat app'),('AI APP','Coding app'),('AI APP','Your agent')]
 TOOLS=['GitHub','Calendar','Database','Slack']
 AY=[90,375,660]; TY=[0,240,480,720]
 def lines(pairs,col):
