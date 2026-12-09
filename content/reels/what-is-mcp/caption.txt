@@ -1,0 +1,19 @@
+What is MCP? 🔌 The USB-C port for AI (explained calmly)
+
+❌ Before: every AI app needed a custom connection to every tool
+3 apps × 4 tools = 12 connections to build
+
+✅ With MCP (Model Context Protocol): one shared standard
+Each tool connects once, each app connects once → 7 connections, and any app works with any tool
+
+🧩 How it works:
+• MCP client = lives inside the AI app
+• MCP server = wraps a tool (GitHub, calendar, database…)
+• Servers offer tools (actions), resources (data) and prompts (templates)
+
+🤖 MCP is how AI agents get their "hands"
+
+💾 Save this · 💬 Comment "CONTEXT" for the next explainer
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#mcp #aiagents #generativeai #learnai #techexplained
