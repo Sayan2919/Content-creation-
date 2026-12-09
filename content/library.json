@@ -49,6 +49,18 @@
       "created": "2026-12-08"
     },
     {
+      "slug": "what-is-mcp",
+      "title": "What is MCP?",
+      "day": 5,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 112,
+      "video": "content/reels/what-is-mcp/video.mp4",
+      "cover": "content/reels/what-is-mcp/cover.png",
+      "caption": "content/reels/what-is-mcp/caption.txt",
+      "created": "2026-12-09"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
