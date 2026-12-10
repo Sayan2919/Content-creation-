@@ -1,0 +1,23 @@
+Prompt vs context: why the same question can get a much better answer 🧠 (explained calmly)
+
+💬 Prompt = what you ask right now
+📚 Context = everything the AI can see when it answers:
+• instructions set up by the app
+• the chat history
+• your files and documents
+• results from tools it used
+• and your prompt
+
+🧑‍💼 Prompt = the question you ask a new colleague
+📋 Context = the briefing pack you hand them first
+
+✅ Context engineering tips:
+• Say who it's for and the goal
+• Share only what's relevant
+• Show an example of a good answer
+• Say what format you want
+
+💾 Save this for your next AI chat
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#promptengineering #generativeai #aiagents #learnai #techexplained
