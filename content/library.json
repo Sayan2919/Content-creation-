@@ -73,6 +73,18 @@
       "created": "2026-12-10"
     },
     {
+      "slug": "fine-tuning-vs-rag",
+      "title": "Fine-tuning vs RAG",
+      "day": 7,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 103,
+      "video": "content/reels/fine-tuning-vs-rag/video.mp4",
+      "cover": "content/reels/fine-tuning-vs-rag/cover.png",
+      "caption": "content/reels/fine-tuning-vs-rag/caption.txt",
+      "created": "2026-12-10"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
