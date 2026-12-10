@@ -1,0 +1,20 @@
+Fine-tuning vs RAG: two ways to make AI work for your business 🛠️ (explained calmly)
+
+📚 RAG gives the AI information to look up
+→ your documents stay outside the model
+→ it searches them at question time
+
+🎯 Fine-tuning teaches the AI new behaviour
+→ extra training on example questions + ideal answers
+→ the model itself changes
+
+✅ Use RAG for knowledge: facts that change, private docs, answers with sources
+✅ Use fine-tuning for behaviour: a consistent tone, a fixed format, a narrow repeated task
+⚠️ Fine-tuning is not a good way to add facts: they go out of date
+
+Rule of thumb: good prompt → add RAG → fine-tune only if you still need it. Many teams use both.
+
+💾 Save this for your next AI project
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#finetuning #rag #generativeai #learnai #techexplained
