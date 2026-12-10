@@ -61,6 +61,18 @@
       "created": "2026-12-09"
     },
     {
+      "slug": "prompt-vs-context",
+      "title": "Prompt vs context",
+      "day": 6,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 88,
+      "video": "content/reels/prompt-vs-context/video.mp4",
+      "cover": "content/reels/prompt-vs-context/cover.png",
+      "caption": "content/reels/prompt-vs-context/caption.txt",
+      "created": "2026-12-10"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
