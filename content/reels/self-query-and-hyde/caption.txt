@@ -1,0 +1,25 @@
+Self-query & HyDE: two clever tricks that help RAG find the right documents 🔎 (explained calmly)
+
+🧩 SELF-QUERY RETRIEVER
+An LLM splits your question in two:
+• search text → "great battery life"
+• exact filters → price < 1000, year = 2025
+It filters first, then searches by meaning.
+✅ Great for catalogues, tickets, contracts
+⚠️ Needs metadata, and a wrong filter hides good results
+
+💡 HyDE (Hypothetical Document Embeddings)
+Questions don't look like answers. So:
+1. An LLM writes a quick guess at the answer (it may be wrong)
+2. It searches with the guess, not the question
+3. It finds the real document
+4. The answer comes from the real document, never the guess
+✅ Great for short or vague questions
+⚠️ One extra AI call, and less helpful when the AI knows nothing about the topic
+
+Self-query = what to filter · HyDE = how to search · Use both together!
+
+💾 Save this for your next RAG project
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#rag #generativeai #llm #learnai #techexplained
