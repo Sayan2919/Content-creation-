@@ -11,7 +11,7 @@ Example: 2,000 in + 500 out ≈ 1.4 cents. Small, until it's 10,000 times a day.
 
 💡 Save money: shorter prompts, concise answers, don't resend long files
 
-💾 Save this · 💬 Comment "MCP" for the next explainer
+💾 Save this for later
 Follow @the.a.i.whisper for one AI concept a day, explained calmly.
 
 #tokens #generativeai #llm #learnai #techexplained

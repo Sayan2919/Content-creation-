@@ -1,0 +1,23 @@
+Advanced RAG: what to do when basic RAG finds the wrong answer 🔍 (explained calmly)
+
+❌ Why basic RAG fails:
+• chunks cut mid-idea
+• exact terms (like error codes) don't match by meaning
+• vague questions
+• the best passage gets buried
+
+✅ The upgraded pipeline:
+1️⃣ Rewrite the question
+2️⃣ Hybrid search: keywords + meaning
+3️⃣ Re-rank: 50 candidates → best 5
+4️⃣ Answer with citations
+5️⃣ Check it's supported by the sources
+
+🤖 Agentic RAG: an agent decides what to search, searches again if needed, and stops when it has enough
+
+📏 Measure, don't guess: did it find the right passages, and is the answer backed by them?
+
+💾 Save this for your next AI project
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#rag #generativeai #aiagents #learnai #techexplained
