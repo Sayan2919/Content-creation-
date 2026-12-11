@@ -97,6 +97,18 @@
       "created": "2026-12-11"
     },
     {
+      "slug": "self-query-and-hyde",
+      "title": "Self-query & HyDE retrievers",
+      "day": 9,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 148,
+      "video": "content/reels/self-query-and-hyde/video.mp4",
+      "cover": "content/reels/self-query-and-hyde/cover.png",
+      "caption": "content/reels/self-query-and-hyde/caption.txt",
+      "created": "2026-12-11"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
