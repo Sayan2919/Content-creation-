@@ -85,6 +85,18 @@
       "created": "2026-12-10"
     },
     {
+      "slug": "advanced-rag",
+      "title": "Advanced RAG",
+      "day": 8,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 133,
+      "video": "content/reels/advanced-rag/video.mp4",
+      "cover": "content/reels/advanced-rag/cover.png",
+      "caption": "content/reels/advanced-rag/caption.txt",
+      "created": "2026-12-11"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,

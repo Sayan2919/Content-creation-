@@ -31,5 +31,5 @@ S=[
  ('',[('<div class="e tag">Save this</div>',None),
   ('<div class="e h" style="font-size:112px">One AI concept a day.</div>','One AI concept a day.'),
   ('<div class="e h a" style="font-size:112px">Explained calmly.</div>','Explained calmly.'),
-  (f'<div class="e p" style="margin-top:56px">Follow <b style="color:#fff">{H}</b></div>','Follow the A.I. whisper.')]),
+  (f'<div class="e p" style="margin-top:56px">Follow <b style="color:#fff">{H}</b><br>Next: what is MCP?</div>','Follow the A.I. whisper. Next up: what is M C P?')]),
 ]

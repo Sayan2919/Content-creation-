@@ -13,7 +13,7 @@ Each tool connects once, each app connects once → 7 connections, and any app w
 
 🤖 MCP is how AI agents get their "hands"
 
-💾 Save this for later
+💾 Save this · 💬 Comment "CONTEXT" for the next explainer
 Follow @the.a.i.whisper for one AI concept a day, explained calmly.
 
 #mcp #aiagents #generativeai #learnai #techexplained

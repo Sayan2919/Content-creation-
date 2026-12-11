@@ -10,6 +10,7 @@ Why doesn't AI know your company's documents? 📄 Meet RAG (explained calmly)
 ✓ Up to date ✓ Uses your private data ✓ Shows sources ✓ Fewer made-up answers
 
 💾 Save this for your next AI meeting
+💬 Comment "HALLUCINATION" and I'll explain why AI makes things up
 
 Follow @the.a.i.whisper for one AI concept a day, explained calmly.
 

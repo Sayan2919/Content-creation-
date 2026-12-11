@@ -10,5 +10,6 @@ Agent = LLM (brain) + Tools (hands) + Loop (engine) + Memory (notebook)
 💬 Comment "AGENT" if you want a post on how to build a simple one.
 
 Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+Tomorrow: RAG explained in 30 seconds.
 
 #aiagents #generativeai #artificialintelligence #learnai #techexplained

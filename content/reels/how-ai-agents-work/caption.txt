@@ -7,6 +7,7 @@ How does an AI agent actually work? 🤖 (explained calmly)
 ✋ Human in the loop = good agents ask before they act
 
 💾 Save this so you can explain AI agents at work
+💬 Comment "RAG" and I'll explain it next
 
 Follow @the.a.i.whisper for one AI concept a day, explained calmly.
 
