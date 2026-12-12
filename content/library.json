@@ -109,6 +109,18 @@
       "created": "2026-12-11"
     },
     {
+      "slug": "inside-a-vector-db",
+      "title": "Inside a vector DB: what happens during retrieval",
+      "day": 10,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 156,
+      "video": "content/reels/inside-a-vector-db/video.mp4",
+      "cover": "content/reels/inside-a-vector-db/cover.png",
+      "caption": "content/reels/inside-a-vector-db/caption.txt",
+      "created": "2026-12-12"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
