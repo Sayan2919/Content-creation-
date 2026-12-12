@@ -1,0 +1,18 @@
+What actually happens inside a vector database when AI searches it? 🔍
+
+Here's the whole trip in 2 minutes 👇
+
+00 · Before any question: every chunk is stored as a vector (hundreds to thousands of numbers) with its text, metadata and an index.
+1️⃣ Your question goes through the same embedding model and becomes a vector too.
+2️⃣ Similar meanings sit close together, so the DB looks for the nearest neighbours (usually by cosine similarity).
+3️⃣ Checking all 10 million vectors is too slow, so it uses Approximate Nearest Neighbour (ANN) search.
+4️⃣ HNSW: a layered graph. Long jumps on the top layer, shorter steps lower down, like highways → main roads → streets.
+5️⃣ Metadata filters are applied, each match gets a score, and the top results go to a re-ranker or straight to the LLM.
+
+All in a few milliseconds. ⚡
+
+💾 Save this for later and share it with someone learning RAG.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#vectordatabase #rag #generativeai #learnai #techexplained
