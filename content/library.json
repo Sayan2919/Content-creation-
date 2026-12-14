@@ -121,6 +121,18 @@
       "created": "2026-12-12"
     },
     {
+      "slug": "agent-types-and-loop",
+      "title": "The agent loop + 5 types of AI agents",
+      "day": 11,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 146,
+      "video": "content/reels/agent-types-and-loop/video.mp4",
+      "cover": "content/reels/agent-types-and-loop/cover.png",
+      "caption": "content/reels/agent-types-and-loop/caption.txt",
+      "created": "2026-12-14"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
