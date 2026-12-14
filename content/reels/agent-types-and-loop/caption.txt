@@ -1,0 +1,24 @@
+A chatbot answers once. An AI agent keeps going until the job is done. 🔁
+
+The secret is the agent loop 👇
+
+1️⃣ Think: the LLM reasons about the goal and picks the next step.
+2️⃣ Act: it calls a tool (search, code, an API).
+3️⃣ Observe: it reads what the tool returned.
+4️⃣ Check: is the goal done? No → loop again. Yes → final answer.
+(This reason-then-act pattern is often called ReAct.)
+
+And the 5 classic types of agents, from simplest to smartest:
+• Simple reflex: if this, then that (a thermostat)
+• Model-based reflex: keeps a memory of the world (a robot vacuum)
+• Goal-based: plans steps to reach a goal (maps finding a route)
+• Utility-based: picks the best option by a score (cheapest + fastest flight)
+• Learning: gets better from feedback (recommendations)
+
+Today's LLM agents mix them all, with an LLM as the brain running the loop. 🧠
+
+💾 Save this for later and share it with someone learning about AI agents.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#aiagents #agenticai #generativeai #learnai #techexplained
