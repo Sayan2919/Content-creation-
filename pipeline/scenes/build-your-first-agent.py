@@ -1,0 +1,56 @@
+# Scenes for the "How to build your first AI agent" Reel. Each element: (html, narration or None).
+def step(k,cls,txt): return f'<div class="e tl"><div class="k {cls}">{k}</div><div class="v">{txt}</div></div>'
+def code(lbl,col,src,size=31):
+    return (f'<div class="e card" style="border-color:{col};padding:26px 32px"><div class="lbl" style="color:{col}">{lbl}</div>'
+            f'<pre style="margin:10px 0 0;font-family:JetBrains Mono;font-size:{size}px;line-height:1.5;color:#E6E9F2;white-space:pre">{src}</pre></div>')
+K=lambda t:f'<span style="color:#B5A6FF">{t}</span>'
+G=lambda t:f'<span style="color:#3DDC97">{t}</span>'
+O=lambda t:f'<span style="color:#FFB547">{t}</span>'
+S=[
+ ('',[('<div class="e tag">AI agents · explained calmly</div>',None),
+  ('<div class="e h" style="font-size:116px">Build your <span class="a">first AI agent</span></div>','Want to build your own AI agent? Here\'s exactly where to start.'),
+  ('<div class="e p" style="margin-top:56px">No research degree needed.<br><b style="color:#fff">Just basic Python and a clear plan.</b></div>','You don\'t need a research degree. Just basic Python, and a clear plan.')]),
+ ('top:230px;bottom:380px',[('<div class="e tag" style="margin-bottom:24px">00 · What an agent is made of</div>',None),
+  ('<div class="dg" style="height:1040px">',None),
+  (bx(235,0,400,175,'INSTRUCTIONS','#FFB547','System prompt','its role and rules',border='#FFB547'),'Every agent has the same few parts. Instructions: a system prompt that sets its role and rules.'),
+  (arrow(435,178,435,318,col='#FFB547'),None),
+  (bx(235,330,400,190,'THE BRAIN','#9B87FF','LLM','reasons and decides',border='#7C5CFF'),'An LLM: the brain that reasons and decides what to do.'),
+  (arrow(330,525,200,680,col='#5CC8FF'),None),
+  (bx(0,690,400,190,'HANDS','#5CC8FF','Tools','functions it can call',border='#5CC8FF'),'Tools: normal functions the model is allowed to call.'),
+  (arrow(540,525,670,680,col='#3DDC97'),None),
+  (bx(470,690,400,190,'NOTEBOOK','#3DDC97','Memory','what happened so far',border='#3DDC97'),'Memory: a record of what happened so far.'),
+  ('<div class="e card" style="position:absolute;left:0;top:920px;width:870px;box-sizing:border-box;border-color:#E25C8A;padding:20px 30px;text-align:center"><div class="p" style="color:#fff;margin:0">All wrapped in a <b style="color:#E25C8A">loop</b>, written by you</div></div>','And a loop, written by you, that ties it all together. Let\'s build it, in four steps.'),
+  ('</div>',None)]),
+ ('',[('<div class="e tag">Step 1 · One LLM call</div>',None),
+  ('<div class="e h2" style="font-size:80px">Start with a <span class="a">single API call.</span></div>','Step one. Start with a single A P I call.'),
+  ('<div class="e card"><div class="p">Pick any model that supports <b style="color:#fff">tool calling</b>: Claude, GPT or Gemini.<br><br>Get an API key. Send a message. Print the reply.</div></div>','Pick any model that supports tool calling, like Claude, GPT, or Gemini. Get an A P I key, send a message, and print the reply.'),
+  ('<div class="e p" style="margin-top:24px">That\'s a chatbot. <b style="color:#fff">Not an agent yet.</b></div>','That\'s a chatbot. Not an agent, yet.')]),
+ ('',[('<div class="e tag">Step 2 · Give it one tool</div>',None),
+  (code('YOUR FUNCTION','#5CC8FF',f'{K("def")} {G("get_weather")}(city):\n    {K("return")} weather_api(city)'),'Step two. Give it one tool. Write a normal Python function, like get weather.'),
+  (code('DESCRIBE IT FOR THE MODEL','#FFB547',f'{{ {O(chr(34)+"name"+chr(34))}: "get_weather",\n  {O(chr(34)+"description"+chr(34))}:\n    "Current weather for a city",\n  {O(chr(34)+"params"+chr(34))}: {{ "city": "string" }} }}'),'Then describe it for the model: a name, what it does, and what inputs it needs.'),
+  ('<div class="e p" style="margin-top:20px">The model <b style="color:#fff">asks</b> for the tool.<br>Your code <b style="color:#fff">runs</b> it and sends back the result.</div>','The model never runs the code itself. It asks for the tool. Your code runs it, and sends the result back.')]),
+ ('',[('<div class="e tag">Step 3 · Wrap it in a loop</div>',None),
+  (code('THE AGENT LOOP · ~10 LINES','#7C5CFF',
+   f'messages = [question]\n{K("for")} _ {K("in")} range(10):  <span style="color:#8B93A7"># step limit</span>\n    reply = llm(messages, tools)\n    {K("if")} reply.tool_call:\n        result = {G("run_tool")}(reply)\n        messages += [reply, result]\n    {K("else")}:\n        {K("print")}(reply.text)\n        {K("break")}',30),
+   'Step three. Wrap it in a loop. Call the model. If it asks for a tool, run it, add the result to the messages, and call the model again.'),
+  ('<div class="e p" style="margin-top:24px">Stops at the <b style="color:#fff">final answer</b>,<br>or when it hits a <b style="color:#E25C8A">step limit</b>.</div>','When it gives a final answer, stop. And always add a step limit, so it can\'t loop forever. Congratulations. That\'s a real agent.')]),
+ ('',[('<div class="e tag">Step 4 · Then use a framework</div>',None),
+  ('<div class="e p" style="margin-bottom:26px">Once you understand the loop:</div>','Step four. Once you understand the loop, use a framework, so you don\'t rebuild everything yourself.'),
+  (step('CODE','kt','LangGraph · CrewAI · OpenAI Agents SDK · Claude Agent SDK'),'For code, try Lang Graph, Crew A.I., or the agent S D Ks from Open A.I. and Anthropic.'),
+  (step('NO-CODE','ka','n8n · Zapier agents'),'Prefer no code? Try N eight N, or Zapier agents.'),
+  (step('TOOLS','ko','MCP servers: ready-made tools to plug in'),'And use M C P servers, to plug in ready-made tools, instead of writing every one.')]),
+ ('',[('<div class="e tag">Your first projects</div>',None),
+  ('<div class="e card" style="border-color:#5CC8FF"><div class="lbl" style="color:#5CC8FF">EASY</div><div class="p" style="color:#fff">Weather or currency agent: one tool</div></div>','Your first projects. Easy: a weather or currency agent, with just one tool.'),
+  ('<div class="e card" style="border-color:#FFB547"><div class="lbl o">MEDIUM</div><div class="p" style="color:#fff">Research agent: web search + summarise</div></div>','Medium: a research agent that searches the web, and summarises what it finds.'),
+  ('<div class="e card" style="border-color:#3DDC97"><div class="lbl g">HARDER</div><div class="p" style="color:#fff">Personal assistant: files, calendar, email</div></div>','Harder: a personal assistant that works with your files, calendar, and email.'),
+  ('<div class="e p" style="margin-top:20px">Tip: <b style="color:#fff">log every step</b>. That\'s how you debug agents.</div>','And one tip. Log every step the agent takes. That\'s how you find out why it went wrong.')]),
+ ('',[('<div class="e tag">Recap</div>',None),
+  (step('1','kt','One LLM API call'),'So, to recap. Start with one LLM call.'),
+  (step('2','ka','Add one tool'),'Add one tool.'),
+  (step('3','ko','Wrap it in a loop + step limit'),'Wrap it in a loop, with a step limit.'),
+  (step('4','kd','Then a framework + a real project'),'Then move to a framework, and build a real project.')]),
+ ('',[('<div class="e tag">Save this</div>',None),
+  ('<div class="e h" style="font-size:112px">One AI concept a day.</div>','One AI concept a day.'),
+  ('<div class="e h a" style="font-size:112px">Explained calmly.</div>','Explained calmly.'),
+  (f'<div class="e p" style="margin-top:56px">Follow <b style="color:#fff">{H}</b></div>','Follow the A.I. whisper.')]),
+]

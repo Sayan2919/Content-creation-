@@ -1,0 +1,23 @@
+Want to build your own AI agent? Here's exactly where to start. 🛠️
+
+You don't need a research degree. Just basic Python and this plan 👇
+
+An agent = instructions (system prompt) + an LLM (the brain) + tools (functions) + memory, all wrapped in a loop you write.
+
+1️⃣ One LLM call: pick a model with tool calling (Claude, GPT or Gemini), get an API key, send a message.
+2️⃣ Add one tool: write a Python function and describe it (name, description, inputs). The model asks for it; your code runs it and sends back the result.
+3️⃣ Wrap it in a loop: call the model → run the tool → add the result → repeat, until it gives a final answer. Always add a step limit!
+4️⃣ Then use a framework: LangGraph, CrewAI or the OpenAI / Claude Agent SDKs. No-code: n8n or Zapier agents. Plug in ready-made tools with MCP servers.
+
+First projects:
+🟦 Easy: weather or currency agent (one tool)
+🟧 Medium: research agent (web search + summarise)
+🟩 Harder: personal assistant (files, calendar, email)
+
+Tip: log every step. That's how you debug agents.
+
+💾 Save this and start building this weekend.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#aiagents #buildinpublic #generativeai #learnai #python
