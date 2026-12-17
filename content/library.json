@@ -133,6 +133,18 @@
       "created": "2026-12-14"
     },
     {
+      "slug": "build-your-first-agent",
+      "title": "Build your first AI agent: where to start",
+      "day": 12,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 147,
+      "video": "content/reels/build-your-first-agent/video.mp4",
+      "cover": "content/reels/build-your-first-agent/cover.png",
+      "caption": "content/reels/build-your-first-agent/caption.txt",
+      "created": "2026-12-17"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
