@@ -145,6 +145,18 @@
       "created": "2026-12-17"
     },
     {
+      "slug": "langchain-vs-langgraph",
+      "title": "LangChain vs LangGraph",
+      "day": 13,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 159,
+      "video": "content/reels/langchain-vs-langgraph/video.mp4",
+      "cover": "content/reels/langchain-vs-langgraph/cover.png",
+      "caption": "content/reels/langchain-vs-langgraph/caption.txt",
+      "created": "2026-12-18"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
