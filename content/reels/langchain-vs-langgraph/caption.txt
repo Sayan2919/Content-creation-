@@ -1,0 +1,26 @@
+LangChain vs LangGraph: same team, different jobs. Here's the difference in 2 minutes. 🧩
+
+🔗 LangChain = the building blocks
+• Model wrappers: swap OpenAI, Claude or Gemini in one line
+• Prompt templates
+• Document loaders, splitters and vector stores for RAG
+• Hundreds of ready-made tool integrations
+Snap them into a chain: prompt | model | parser. Great for simple flows, but a chain only goes one way.
+
+🕸️ LangGraph = your agent as a graph
+• Nodes = steps (e.g. "agent" calls the LLM, "tools" runs a tool)
+• Edges = what comes next, including conditional edges ("needs a tool?")
+• Loops: tools → back to agent, until it's done
+• Shared state that every node reads and updates
+• Built-in extras: memory (pause and resume), human approval, streaming
+
+Which one?
+✅ LangChain: RAG Q&A, summarising, quick prototypes
+✅ LangGraph: agents that loop and decide, with tools, retries, approvals and multi-agent setups
+💡 They work together: use LangChain parts inside LangGraph nodes. LangChain's own agents now run on LangGraph.
+
+💾 Save this for when you start building.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#langchain #langgraph #aiagents #generativeai #learnai

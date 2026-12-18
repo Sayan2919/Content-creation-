@@ -1,0 +1,63 @@
+# Scenes for the "LangChain vs LangGraph" Reel. Each element: (html, narration or None).
+def step(k,cls,txt): return f'<div class="e tl"><div class="k {cls}">{k}</div><div class="v">{txt}</div></div>'
+def code(lbl,col,src,size=31):
+    return (f'<div class="e card" style="border-color:{col};padding:26px 32px"><div class="lbl" style="color:{col}">{lbl}</div>'
+            f'<pre style="margin:10px 0 0;font-family:JetBrains Mono;font-size:{size}px;line-height:1.5;color:#E6E9F2;white-space:pre">{src}</pre></div>')
+K=lambda t:f'<span style="color:#B5A6FF">{t}</span>'
+G=lambda t:f'<span style="color:#3DDC97">{t}</span>'
+O=lambda t:f'<span style="color:#FFB547">{t}</span>'
+def lab(x,y,t,col): return f'<svg class="e" width="870" height="1100" style="position:absolute;left:0;top:0"><text x="{x}" y="{y}" font-family="JetBrains Mono" font-size="28" fill="{col}">{t}</text></svg>'
+S=[
+ ('',[('<div class="e tag">AI agents · explained calmly</div>',None),
+  ('<div class="e h" style="font-size:116px"><span class="a">LangChain</span> vs <span class="a">LangGraph</span></div>','Lang Chain and Lang Graph. Two names you hear everywhere in A.I. So what\'s the difference?'),
+  ('<div class="e p" style="margin-top:56px">Same team. <b style="color:#fff">Different jobs.</b></div>','They come from the same team, but they do different jobs. Let\'s break it down.')]),
+ ('',[('<div class="e tag">01 · LangChain = the building blocks</div>',None),
+  ('<div class="e p" style="margin-bottom:26px">A Python toolkit with ready-made parts:</div>','Lang Chain is a toolkit of ready made building blocks, for apps that use LLMs.'),
+  (step('MODELS','kt','Swap OpenAI, Claude or Gemini in one line'),'Model wrappers, so you can swap Open A.I., Claude, or Gemini, by changing one line.'),
+  (step('PROMPTS','ka','Reusable prompt templates'),'Prompt templates you can reuse.'),
+  (step('DATA','ko','Document loaders, splitters, vector stores'),'Document loaders, text splitters, and vector stores, for rag.'),
+  (step('TOOLS','kd','Hundreds of ready-made integrations'),'And hundreds of ready made tool integrations.')]),
+ ('top:230px;bottom:380px',[('<div class="e tag" style="margin-bottom:24px">02 · Chains: a straight line</div>',None),
+  ('<div class="dg" style="height:640px">',None),
+  (bx(0,0,260,175,'STEP 1','#FFB547','Prompt','the template',border='#FFB547'),'You snap these blocks together into a chain. A prompt,'),
+  (arrow(262,88,300,88,col='#7C5CFF'),None),
+  (bx(305,0,260,175,'STEP 2','#9B87FF','Model','the LLM',border='#7C5CFF'),'then the model,'),
+  (arrow(567,88,605,88,col='#7C5CFF'),None),
+  (bx(610,0,260,175,'STEP 3','#3DDC97','Parser','clean output',border='#3DDC97'),'then a parser that cleans up the output.'),
+  ('<div class="e" style="position:absolute;left:0;top:225px;width:870px">'+code('LANGCHAIN','#7C5CFF',f'chain = prompt {O("|")} model {O("|")} parser\nchain.{G("invoke")}({{"topic": "RAG"}})',32).replace('class="e card"','class="card"')+'</div>','In code, it\'s just a pipe: prompt, into model, into parser.'),
+  ('<div class="e p" style="position:absolute;left:0;top:500px;width:870px">Great for simple flows. But it only goes <b style="color:#E25C8A">one way</b>.</div>','Great for simple flows, like a rag question and answer bot. But a chain only goes one way, from start to finish.'),
+  ('</div>',None)]),
+ ('top:230px;bottom:380px',[('<div class="e tag" style="margin-bottom:24px">03 · LangGraph = agents as a graph</div>',None),
+  ('<div class="dg" style="height:1100px">',None),
+  (bx(235,0,400,130,'START','#8B93A7','Question','',border='#5C6488'),'Agents need more. They loop, they branch, and they retry. That\'s what Lang Graph is for. You draw your agent as a graph.'),
+  (arrow(435,133,435,222,col='#8B93A7'),None),
+  (bx(235,230,400,190,'NODE','#9B87FF','agent','calls the LLM',border='#7C5CFF'),'Each step is a node. Here, an agent node that calls the LLM.'),
+  (arrow(560,425,680,555,'needs a tool?',420,535,col='#5CC8FF'),'Edges decide what comes next. If the LLM wants a tool,'),
+  (bx(470,560,400,190,'NODE','#5CC8FF','tools','runs the tool',border='#5CC8FF'),'it goes to the tools node, which runs it.'),
+  (arrow(860,555,640,340,'loop back',712,392,col='#E25C8A'),'And then, an edge loops straight back to the agent. That loop is something a simple chain can\'t do.'),
+  (arrow(310,425,200,555,'done',150,470,col='#3DDC97'),'When it\'s done,'),
+  (bx(0,560,400,190,'END','#3DDC97','Final answer','',border='#3DDC97'),'it goes to the end, with the final answer.'),
+  ('<div class="e card" style="position:absolute;left:0;top:800px;width:870px;box-sizing:border-box;border-color:#FFB547;padding:22px 32px"><div class="lbl o">SHARED STATE</div><div class="p" style="margin:0;color:#fff">Messages and results that every node reads and updates</div></div>','And every node reads and updates a shared state: the messages and results so far.'),
+  ('</div>',None)]),
+ ('',[('<div class="e tag">04 · The same graph in code</div>',None),
+  (code('LANGGRAPH','#5CC8FF',
+   f'graph = {G("StateGraph")}(State)\ngraph.add_node("agent", call_llm)\ngraph.add_node("tools", run_tools)\ngraph.add_edge(START, "agent")\ngraph.{O("add_conditional_edges")}(\n    "agent", needs_tool)\ngraph.add_edge("tools", "agent")\napp = graph.{G("compile")}()',29),
+   'Here\'s the same graph in code. Add the nodes, connect them with edges, add a conditional edge for the decision, and compile.'),
+  ('<div class="e p" style="margin-top:26px">Plus built-in extras:</div>','And you get some powerful extras, built in.'),
+  (step('MEMORY','kt','Save state, pause and resume later'),'Memory: save the state, and pause and resume later.'),
+  (step('HUMAN','ka','Ask a person to approve before acting'),'Human in the loop: ask a person to approve, before the agent acts.'),
+  (step('STREAM','ko','Show each step live as it runs'),'And streaming, to show each step live as it runs.')]),
+ ('',[('<div class="e tag">05 · Which one should you use?</div>',None),
+  ('<div class="e card" style="border-color:#7C5CFF"><div class="lbl a">LANGCHAIN</div><div class="p" style="color:#fff">Simple, one-way flows<br><span style="color:#C9CEDA">RAG Q&amp;A, summarising, quick prototypes</span></div></div>','So which one should you use? Lang Chain, for simple one way flows. Rag question and answer, summarising, and quick prototypes.'),
+  ('<div class="e card" style="border-color:#5CC8FF"><div class="lbl" style="color:#5CC8FF">LANGGRAPH</div><div class="p" style="color:#fff">Agents that loop and decide<br><span style="color:#C9CEDA">Tools, retries, approvals, multi-agent</span></div></div>','Lang Graph, for agents that loop and make decisions. Tools, retries, human approvals, and teams of agents.'),
+  ('<div class="e card" style="border-color:#3DDC97"><div class="lbl g">BEST OF BOTH</div><div class="p" style="color:#fff">They work together: LangChain parts inside LangGraph nodes</div></div>','And the best part? They work together. You can use Lang Chain parts inside Lang Graph nodes. In fact, Lang Chain\'s own agents now run on Lang Graph.')]),
+ ('',[('<div class="e tag">Recap</div>',None),
+  (step('CHAIN','kt','LangChain: building blocks in a straight line'),'So, to recap. Lang Chain gives you building blocks, connected in a straight line.'),
+  (step('GRAPH','ka','LangGraph: nodes, edges, loops'),'Lang Graph gives you nodes, edges, and loops.'),
+  (step('STATE','ko','Shared state + memory + human approval'),'With shared state, memory, and human approval.'),
+  (step('START','kd','Learn the blocks, then build the graph'),'Learn the blocks first. Then build the graph.')]),
+ ('',[('<div class="e tag">Save this</div>',None),
+  ('<div class="e h" style="font-size:112px">One AI concept a day.</div>','One AI concept a day.'),
+  ('<div class="e h a" style="font-size:112px">Explained calmly.</div>','Explained calmly.'),
+  (f'<div class="e p" style="margin-top:56px">Follow <b style="color:#fff">{H}</b></div>','Follow the A.I. whisper.')]),
+]
