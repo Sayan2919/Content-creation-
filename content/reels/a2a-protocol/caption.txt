@@ -1,0 +1,23 @@
+Your agent is built with LangGraph. Mine is built with CrewAI. Can they work together? With A2A, yes. 🤝
+
+A2A (Agent2Agent) is an open standard that lets AI agents find each other, hand over tasks and send back results. Google started it in 2025, and it's now run by the Linux Foundation with 100+ companies supporting it.
+
+🔌 A2A vs MCP
+• MCP = agent ↔ tools and data
+• A2A = agent ↔ other agents
+They work together, not against each other.
+
+How it works 👇
+1️⃣ Agent Card: every agent publishes a public "business card" with its name, skills, URL and how to log in.
+2️⃣ Tasks: the client agent sends a task. It moves through clear statuses: submitted → working → input-required → completed.
+3️⃣ Artifacts: the result comes back (e.g. a booking confirmation).
+
+Under the hood: plain HTTP + JSON-RPC, streaming updates, push notifications for long tasks. Agents share results, not their memory, prompts or tools.
+
+Example: your trip planner hires a flights agent, a hotels agent and a weather agent from 3 different companies, built with 3 different frameworks. No custom glue code.
+
+💾 Save this for later and share it with someone building agents.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#a2a #aiagents #multiagent #generativeai #learnai
