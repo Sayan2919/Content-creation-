@@ -157,6 +157,18 @@
       "created": "2026-12-18"
     },
     {
+      "slug": "a2a-protocol",
+      "title": "A2A: how AI agents talk to each other",
+      "day": 14,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 158,
+      "video": "content/reels/a2a-protocol/video.mp4",
+      "cover": "content/reels/a2a-protocol/cover.png",
+      "caption": "content/reels/a2a-protocol/caption.txt",
+      "created": "2026-12-19"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
