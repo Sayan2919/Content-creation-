@@ -1,0 +1,62 @@
+# Scenes for the "LLM fine-tuning, and why not full retraining" Reel. Each element: (html, narration or None).
+def step(k,cls,txt): return f'<div class="e tl"><div class="k {cls}">{k}</div><div class="v">{txt}</div></div>'
+def card(lbl,col,body,mt=0): return f'<div class="e card" style="border-color:{col};margin-top:{mt}px"><div class="lbl" style="color:{col}">{lbl}</div><div class="p" style="color:#fff">{body}</div></div>'
+def sv(inner,h=700): return f'<svg class="e" width="870" height="{h}" style="position:absolute;left:0;top:0">{inner}</svg>'
+T=lambda x,y,t,c,s=28,a='middle':f'<text x="{x}" y="{y}" text-anchor="{a}" font-family="JetBrains Mono" font-size="{s}" fill="{c}">{t}</text>'
+grid=''.join(f'<line x1="{20+i*34}" y1="60" x2="{20+i*34}" y2="440" stroke="#2A3352" stroke-width="2"/><line x1="20" y1="{60+i*34}" x2="400" y2="{60+i*34}" stroke="#2A3352" stroke-width="2"/>' for i in range(12))
+W=sv(f'<rect x="20" y="60" width="380" height="380" rx="10" fill="#151B30" stroke="#5C6488" stroke-width="4"/>{grid}'+T(210,40,'ORIGINAL WEIGHTS','#8B93A7')+T(210,265,'FROZEN','#C9CEDA',40)+T(210,490,'billions of numbers','#8B93A7',26))
+A=sv(T(452,262,'+','#fff',60)+f'<rect x="500" y="60" width="50" height="380" rx="8" fill="#7C5CFF" opacity=".9"/>'+T(525,40,'A','#B5A6FF',34))
+B=sv(f'<rect x="590" y="226" width="270" height="50" rx="8" fill="#1FA971" opacity=".95"/>'+T(725,205,'B','#3DDC97',34)+T(680,490,'small adapters: trained','#3DDC97',26))
+S=[
+ ('',[('<div class="e tag">AI concepts · explained calmly</div>',None),
+  ('<div class="e h" style="font-size:112px">LLM <span class="a">fine-tuning</span>, and why not retrain?</div>','Want an A.I. model that writes in your style? You don\'t build a new one from scratch.'),
+  ('<div class="e p" style="margin-top:56px">You don\'t rebuild the brain.<br><b style="color:#fff">You give it extra lessons.</b></div>','You give it extra lessons. That\'s fine tuning.')]),
+ ('',[('<div class="e tag">01 · How an LLM is born</div>',None),
+  ('<div class="e p" style="margin-bottom:26px">Pre-training a big model from scratch takes:</div>','First, how is an LLM made? Pre training from scratch takes a lot.'),
+  (step('DATA','kt','Trillions of words from the internet'),'Trillions of words of text.'),
+  (step('GPUs','ka','Thousands of GPUs running together'),'Thousands of G P Us, running together.'),
+  (step('TIME','ko','Weeks to months of training'),'Weeks to months of training.'),
+  (step('COST','kd','Tens of millions of dollars, or more'),'And tens of millions of dollars, or more.'),
+  (card('THE RESULT · A BASE MODEL','#7C5CFF','Knows language and the world.<br><span style="color:#C9CEDA">But not your style, format or task.</span>',26),'The result is a base model. It knows language and the world. But it doesn\'t know your style, your format, or your task.')]),
+ ('top:230px;bottom:380px',[('<div class="e tag" style="margin-bottom:24px">02 · Fine-tuning = extra lessons</div>',None),
+  ('<div class="dg" style="height:1060px">',None),
+  (bx(0,0,870,175,'START WITH','#9B87FF','A pre-trained model','it already knows language',border='#7C5CFF'),'Fine tuning starts with that pre trained model.'),
+  (arrow(435,180,435,250,col='#7C5CFF'),None),
+  (bx(0,260,870,175,'ADD','#FFB547','Your examples','often hundreds to a few thousand',border='#FFB547'),'Then you train it a little more, on your own examples. Often just hundreds, to a few thousand.'),
+  (arrow(435,440,435,510,col='#3DDC97'),None),
+  (bx(0,520,870,175,'GET','#3DDC97','Your specialised model','same brain, new habits',border='#3DDC97'),'And you get your own specialised model. Same brain, new habits.'),
+  ('<div class="e card" style="position:absolute;left:0;top:740px;width:870px;box-sizing:border-box;padding:24px 32px"><div class="lbl" style="color:#8B93A7">ONE TRAINING EXAMPLE</div><div class="p" style="margin:0;font-size:36px"><b style="color:#fff">Input:</b> "Customer says the parcel is late"<br><b style="color:#fff">Output:</b> "So sorry! Here\'s your tracking link…"</div></div>','Each example is just an input, and the perfect output you want. The model learns the pattern.'),
+  ('</div>',None)]),
+ ('',[('<div class="e tag">03 · Why not retrain from scratch?</div>',None),
+  (step('COST','kt','Millions of dollars vs often under $100'),'So why not just retrain the whole model, from scratch, with your data? First, cost. Millions of dollars, versus often under a hundred.'),
+  (step('DATA','ka','Trillions of words vs a few thousand examples'),'Second, data. You\'d need trillions of words. Fine tuning needs a few thousand examples.'),
+  (step('TIME','ko','Months vs hours'),'Third, time. Months, versus hours.'),
+  (card('AND MOST IMPORTANT','#E25C8A','Your small dataset can\'t teach everything it already knows.',26),'And your small dataset could never teach it everything it already knows.')]),
+ ('',[('<div class="e tag">04 · Even full fine-tuning is heavy</div>',None),
+  ('<div class="e p" style="margin-bottom:26px"><b style="color:#fff">Full fine-tuning</b> updates every single weight.</div>','But even normal fine tuning can be heavy. Full fine tuning updates every single weight in the model.'),
+  (step('MEMORY','kt','A 70B model can need over a terabyte of GPU memory'),'For a seventy billion parameter model, that can need over a terabyte of G P U memory.'),
+  (step('STORAGE','ka','A full copy of the model for every task'),'You get a full copy of the model, for every task.'),
+  (step('RISK','ko','It can forget old skills'),'And it can forget some of its old skills. That\'s called catastrophic forgetting.'),
+  ('<div class="e h2" style="margin-top:40px;font-size:72px">So there\'s a smarter way: <span class="a">LoRA.</span></div>','So there\'s a smarter way. It\'s called Lora.')]),
+ ('top:230px;bottom:380px',[('<div class="e tag" style="margin-bottom:24px">05 · LoRA: train tiny add-ons</div>',None),
+  ('<div class="dg" style="height:1080px">',None),
+  (W,'Lora stands for low rank adaptation. The original weights stay frozen. Not a single one changes.'),
+  (A,'Instead, you add two tiny matrices, called A,'),
+  (B,'and B, next to the frozen weights. Only these small adapters are trained.'),
+  ('<div class="e card" style="position:absolute;left:0;top:540px;width:870px;box-sizing:border-box;padding:24px 32px;border-color:#1FA971"><div class="p" style="margin:0;color:#fff">Train <b class="g">under 1%</b> of the weights.<br><span style="color:#C9CEDA">Adapter file: megabytes, not gigabytes.</span></div></div>','That\'s often less than one percent of the weights. And the adapter file is just megabytes, not gigabytes.'),
+  ('<div class="e card" style="position:absolute;left:0;top:860px;width:870px;box-sizing:border-box;padding:24px 32px"><div class="lbl" style="color:#8B93A7">ANALOGY</div><div class="p" style="margin:0;color:#fff">Don\'t rewrite the textbook. <b class="a">Add sticky notes.</b></div></div>','Don\'t rewrite the textbook. Just add sticky notes, and swap them for each task.'),
+  ('</div>',None)]),
+ ('',[('<div class="e tag">06 · QLoRA: even cheaper</div>',None),
+  (card('Q = QUANTISED','#FFB547','Compress the frozen model to <b>4-bit</b> numbers, then add LoRA adapters.'),'Want it even cheaper? Q Lora compresses the frozen model, down to four bit numbers, and then adds Lora adapters on top.'),
+  (card('THE RESULT','#3DDC97','Fine-tune huge models on <b>a single GPU</b>.',10),'The result? You can fine tune huge models, on a single G P U.'),
+  ('<div class="e p" style="margin-top:30px">Fine-tune for <b style="color:#fff">style, format and tasks</b>.<br>Not for facts that change. That\'s RAG\'s job.</div>','Remember: fine tune for style, format, and tasks. Not for facts that keep changing. That\'s rag\'s job.')]),
+ ('',[('<div class="e tag">Recap</div>',None),
+  (step('BASE','kt','Pre-training is huge: leave it to the labs'),'So, to recap. Pre training is huge. Leave it to the big labs.'),
+  (step('TUNE','ka','Fine-tuning = extra lessons on your examples'),'Fine tuning gives the model extra lessons, on your examples.'),
+  (step('LoRA','ko','Freeze the model, train tiny adapters'),'Lora freezes the model, and trains tiny adapters.'),
+  (step('QLoRA','kd','Compress + LoRA = one GPU'),'And Q Lora makes it possible on one G P U.')]),
+ ('',[('<div class="e tag">Save this</div>',None),
+  ('<div class="e h" style="font-size:112px">One AI concept a day.</div>','One AI concept a day.'),
+  ('<div class="e h a" style="font-size:112px">Explained calmly.</div>','Explained calmly.'),
+  (f'<div class="e p" style="margin-top:56px">Follow <b style="color:#fff">{H}</b></div>','Follow the A.I. whisper.')]),
+]
