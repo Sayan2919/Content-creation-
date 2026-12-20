@@ -169,6 +169,18 @@
       "created": "2026-12-19"
     },
     {
+      "slug": "llm-fine-tuning-lora",
+      "title": "LLM fine-tuning, and why not retrain from scratch",
+      "day": 15,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 168,
+      "video": "content/reels/llm-fine-tuning-lora/video.mp4",
+      "cover": "content/reels/llm-fine-tuning-lora/cover.png",
+      "caption": "content/reels/llm-fine-tuning-lora/caption.txt",
+      "created": "2026-12-20"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
