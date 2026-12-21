@@ -181,6 +181,18 @@
       "created": "2026-12-20"
     },
     {
+      "slug": "transformer-architecture",
+      "title": "The Transformer, explained",
+      "day": 16,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 157,
+      "video": "content/reels/transformer-architecture/video.mp4",
+      "cover": "content/reels/transformer-architecture/cover.png",
+      "caption": "content/reels/transformer-architecture/caption.txt",
+      "created": "2026-12-21"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
