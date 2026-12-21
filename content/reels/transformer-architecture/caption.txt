@@ -1,0 +1,9 @@
+ChatGPT, Claude and Gemini all run on one 2017 idea: the Transformer. 🧠
+
+Here's what happens inside, from your words to the next word it writes.
+
+💾 Save this for when someone asks how LLMs actually work.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#transformers #llm #deeplearning #generativeai #learnai
