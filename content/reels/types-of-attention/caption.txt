@@ -1,0 +1,9 @@
+Attention is the heart of every Transformer. But there isn't just one kind. 👀
+
+Self, causal, cross, multi-head, plus the speed tricks that let models read long documents.
+
+💾 Save this to come back to when you study Transformers.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#attention #transformers #llm #deeplearning #learnai
