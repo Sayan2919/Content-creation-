@@ -193,6 +193,18 @@
       "created": "2026-12-21"
     },
     {
+      "slug": "types-of-attention",
+      "title": "Types of attention",
+      "day": 17,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 157,
+      "video": "content/reels/types-of-attention/video.mp4",
+      "cover": "content/reels/types-of-attention/cover.png",
+      "caption": "content/reels/types-of-attention/caption.txt",
+      "created": "2026-12-21"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
