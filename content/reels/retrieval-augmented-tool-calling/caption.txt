@@ -1,0 +1,9 @@
+Your agent has 500 tools. Should it see all 500 every time? No. 🧰
+
+Retrieval-augmented tool calling: search your tools like documents, and hand the LLM only the few it needs.
+
+💾 Save this for when your agent outgrows its toolbox.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#aiagents #rag #toolcalling #generativeai #learnai
