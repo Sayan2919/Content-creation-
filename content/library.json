@@ -205,6 +205,18 @@
       "created": "2026-12-21"
     },
     {
+      "slug": "retrieval-augmented-tool-calling",
+      "title": "Retrieval-augmented tool calling",
+      "day": 18,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 128,
+      "video": "content/reels/retrieval-augmented-tool-calling/video.mp4",
+      "cover": "content/reels/retrieval-augmented-tool-calling/cover.png",
+      "caption": "content/reels/retrieval-augmented-tool-calling/caption.txt",
+      "created": "2026-12-24"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
