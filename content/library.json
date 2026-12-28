@@ -217,6 +217,18 @@
       "created": "2026-12-24"
     },
     {
+      "slug": "context-section-aware-retrieval",
+      "title": "Context-aware & section-aware retrieval",
+      "day": 19,
+      "type": "reel",
+      "voice": "af_heart",
+      "duration": 138,
+      "video": "content/reels/context-section-aware-retrieval/video.mp4",
+      "cover": "content/reels/context-section-aware-retrieval/cover.png",
+      "caption": "content/reels/context-section-aware-retrieval/caption.txt",
+      "created": "2026-12-28"
+    },
+    {
       "slug": "carousel-chatbot-vs-agent",
       "title": "Chatbot vs AI agent (carousel)",
       "day": 0,
