@@ -1,0 +1,9 @@
+Flat, IVF, PQ or HNSW? Every vector database makes this choice for you. Here's what it's choosing. ⚙️
+
+Plus the 3 HNSW knobs (M, efConstruction, efSearch) and a simple recipe to tune them.
+
+💾 Save this for your next vector DB setup.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#vectordatabase #hnsw #rag #generativeai #learnai
