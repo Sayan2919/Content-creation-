@@ -1,0 +1,9 @@
+Your RAG found the right paragraph and still got it wrong? Your chunks lost their context. 🧩
+
+Context-aware and section-aware retrieval give it back, so search finds the right chunk and the LLM can trust it.
+
+💾 Save this for your next RAG build.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#rag #retrieval #llm #generativeai #learnai
