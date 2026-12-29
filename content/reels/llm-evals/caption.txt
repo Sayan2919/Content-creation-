@@ -1,0 +1,9 @@
+You changed your prompt. Is your AI app better or worse? "It looked fine" is not an answer. 📊
+
+Evals turn that guess into a number: real test questions, smart scoring, and a check before every change ships.
+
+💾 Save this before your next prompt change.
+
+Follow @the.a.i.whisper for one AI concept a day, explained calmly.
+
+#llmevals #aiengineering #llm #generativeai #learnai
